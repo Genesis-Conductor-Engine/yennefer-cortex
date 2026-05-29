@@ -1,0 +1,48 @@
+{
+  "$schema": "https://www.schemastore.org/schemas/json/claude-code-marketplace.json",
+  "name": "genesis-conductor-yennefer-cortex",
+  "owner": {
+    "name": "Igor Holt (@invariantx) / Genesis Conductor Engine",
+    "email": "iholt@mymail.aacc.edu",
+    "url": "https://github.com/Genesis-Conductor-Engine"
+  },
+  "description": "Yennefer Cortex — live thermodynamic dashboard for the Genesis Conductor Engine by Igor Holt (@invariantx). Next.js surface consuming the public JSONL feed from cortex-feed. Real-time metrics: ε_th (Thermodynamic Eigen-Scalar), Crystalline Score (invariant coherence), and Dissonance R (field misalignment with Maru trigger threshold >0.4). Powered by GitHub-fed data for thermodynamic daemon visibility. Part of the broader Genesis Conductor ecosystem including Diamond Node (GTX 1650 QUBO), OpenClaw skills, and A2A orchestration. Deployed on Vercel with full local dev and workflow support.",
+  "version": "1.0.0",
+  "homepage": "https://github.com/Genesis-Conductor-Engine/yennefer-cortex",
+  "keywords": [
+    "genesis-conductor",
+    "igor-holt",
+    "invariantx",
+    "yennefer-cortex",
+    "thermodynamic-dashboard",
+    "epsilon-th",
+    "crystalline-score",
+    "dissonance-r",
+    "maru-trigger",
+    "cortex-feed",
+    "jsonl-feed",
+    "thermodynamic-daemon",
+    "diamondnode",
+    "openclaw",
+    "a2a"
+  ],
+  "plugins": [
+    {
+      "name": "yennefer-cortex-dashboard",
+      "source": "https://github.com/Genesis-Conductor-Engine/yennefer-cortex",
+      "description": "Live Next.js thermodynamic metrics dashboard for Genesis Conductor. Displays ε_th Thermodynamic Eigen-Scalar, Crystalline Score (invariant coherence), and Dissonance R (Maru trigger >0.4) from the cortex-feed JSONL source of truth. Essential real-time surface for monitoring thermodynamic daemon state, inversions, and maru_reframes in the Genesis Conductor engine.",
+      "version": "1.0.0",
+      "tags": ["thermodynamic", "dashboard", "metrics", "genesis-conductor", "yennerfer"],
+      "category": "visualization",
+      "homepage": "https://github.com/Genesis-Conductor-Engine/yennefer-cortex",
+      "keywords": ["Yennefer Cortex dashboard", "ε_th Thermodynamic Eigen-Scalar", "Crystalline Score", "Dissonance R Maru", "cortex-feed JSONL"]
+    }
+  ],
+  "links": {
+    "x": "https://x.com/invariantx",
+    "website": "https://genesisconductor.io",
+    "cortex-feed": "https://github.com/Genesis-Conductor-Engine/cortex-feed",
+    "openclaw-skills": "https://github.com/igor-holt/openclaw-skills",
+    "diamondnode": "https://github.com/Genesis-Conductor-Engine/diamondnode"
+  }
+}
